@@ -16,7 +16,6 @@ with open(file_path, "r") as f:
             dial += 100
         if(dial == 0):
             passwd += 1
-        print(dial)
 
 print(passwd)
         
